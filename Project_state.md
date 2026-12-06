@@ -1,7 +1,7 @@
 # Project State: code-mix-Sindarin
 
 > **Last updated:** 2026-12-05
-> **Current phase:** build
+> **Current phase:** maintenance
 > **Overall health:** green
 
 ---
@@ -20,9 +20,11 @@ Provide an offline, canon-only English–Sindarin dictionary and reversible code
 - [x] 26 tests passing; compile checks clean
 - [x] Wheel built and installed in a clean venv; packaged data verified
 - [x] Canon audit and real CLI demos verified
+- [x] GitHub publication: initial commit fccafde
+- [x] GitHub Actions green on Python 3.10 and 3.12
 
 ### In Progress
-- [ ] Commit, GitHub publication, remote verification
+- None
 
 ### Not Started
 - [ ] Optional Web UI or JSON API (not requested in the initial scope)
@@ -43,7 +45,7 @@ Provide an offline, canon-only English–Sindarin dictionary and reversible code
 
 ## 5. Next Step (only ONE)
 
-> **Next:** Finish package installation, run all tests and real CLI demos, then publish `main` to GitHub.
+> **Next:** Optionally tag `v0.1.0`; no required implementation work remains in the initial scope.
 
 ## 6. Environment & Tooling Notes
 - Runtime: Python 3.10+; development venv uses uv-managed CPython 3.12
@@ -54,6 +56,7 @@ Provide an offline, canon-only English–Sindarin dictionary and reversible code
 
 ## 7. Recent Session Log
 - 2026-12-05: Researched canonical Sindarin sources and fetched 60 Eldamo entries; built 93-entry sourced dataset, CLI, tests, and documentation scaffold.
+- 2026-12-05: Published fccafde to GitHub `main`; verified clean wheel install, 26 tests, canon audit, and green CI on Python 3.10/3.12.
 
 ## 8. References
 - Canon policy: `docs/CANON.md`
