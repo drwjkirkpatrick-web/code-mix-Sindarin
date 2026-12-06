@@ -1,0 +1,9 @@
+# Attribution and rights
+
+Original code and documentation in this repository are released under the MIT License in `LICENSE`.
+
+The dataset contains short linguistic forms and brief attested passages by J.R.R. Tolkien. Those quoted materials remain the property of their respective rights holders, including the Tolkien Estate and relevant publishers. No ownership or broader license over them is claimed by this project.
+
+The dataset cites Eldamo (Paul Strack), Glǽmscrafu (JRRVF), Tolkien Gateway, and the Elvish Linguistic Fellowship as research aids and publication locators. Each record in `src/sindarin_code/canonical.json` includes its own source reference and HTTPS link. `docs/TRANSLATIONS.md` presents the same citations in a readable list.
+
+No film scripts, movie-only phrase books, or fan-created Neo-Sindarin forms are presented as Tolkien canon.

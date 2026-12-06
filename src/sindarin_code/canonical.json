@@ -1,0 +1,1290 @@
+{
+  "schema": 1,
+  "dataset_version": "1.0.0",
+  "title": "code-mix-Sindarin canonical lexicon",
+  "scope": "Tolkien-attested Late Sindarin only; no Neo-Sindarin or film-only neologisms",
+  "security": "Reversible code mixing and casual obfuscation only — not encryption or confidentiality.",
+  "words": [
+    {
+      "id": "friend",
+      "english": [
+        "friend"
+      ],
+      "sindarin": "mellon",
+      "pos": "noun",
+      "gloss": "friend",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "AotM/62; Let/424; LotR/305, 308; LotRI/Mellon; PE17/41, 97; PE23/136, 143; SA/mel; SD/129; VT44/26; WJ/412",
+      "source_url": "https://eldamo.org/content/words/word-2964964287.html",
+      "notes": ""
+    },
+    {
+      "id": "father",
+      "english": [
+        "father",
+        "dad"
+      ],
+      "sindarin": "adar",
+      "pos": "noun",
+      "gloss": "father",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PM/324; SD/127, 135; VT44/22; VT48/17",
+      "source_url": "https://eldamo.org/content/words/word-1791197021.html",
+      "notes": ""
+    },
+    {
+      "id": "mother",
+      "english": [
+        "mother"
+      ],
+      "sindarin": "emel",
+      "pos": "noun",
+      "gloss": "mother",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "VT48/17",
+      "source_url": "https://eldamo.org/content/words/word-921714735.html",
+      "notes": ""
+    },
+    {
+      "id": "son",
+      "english": [
+        "son"
+      ],
+      "sindarin": "ion",
+      "pos": "noun",
+      "gloss": "son",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "AotM/62; MR/373; SD/129; VT50/18",
+      "source_url": "https://eldamo.org/content/words/word-87992701.html",
+      "notes": "Also written ionn in some attestations."
+    },
+    {
+      "id": "daughter",
+      "english": [
+        "daughter"
+      ],
+      "sindarin": "sell",
+      "pos": "noun",
+      "gloss": "daughter",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "AotM/62; SD/129; VT50/18",
+      "source_url": "https://eldamo.org/content/words/word-3339236895.html",
+      "notes": "The English gloss is marked tentative by Eldamo; the Sindarin form is Tolkien-attested."
+    },
+    {
+      "id": "wife",
+      "english": [
+        "wife"
+      ],
+      "sindarin": "bess",
+      "pos": "noun",
+      "gloss": "wife",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "AotM/62; SD/129",
+      "source_url": "https://eldamo.org/content/words/word-3367157657.html",
+      "notes": ""
+    },
+    {
+      "id": "king",
+      "english": [
+        "king"
+      ],
+      "sindarin": "aran",
+      "pos": "noun",
+      "gloss": "king",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "AotM/62; Let/426; LotR/305; PE17/40, 111, 113, 147; PM/358; SA/ar(a); SD/128-129",
+      "source_url": "https://eldamo.org/content/words/word-658710813.html",
+      "notes": ""
+    },
+    {
+      "id": "lord",
+      "english": [
+        "lord",
+        "master"
+      ],
+      "sindarin": "hîr",
+      "pos": "noun",
+      "gloss": "lord",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "AotM/62; LB/354; Let/282, 382; PM/210; SA/heru; SD/129; UT/318; VT41/9",
+      "source_url": "https://eldamo.org/content/words/word-3444049341.html",
+      "notes": ""
+    },
+    {
+      "id": "gift",
+      "english": [
+        "gift"
+      ],
+      "sindarin": "ann",
+      "pos": "noun",
+      "gloss": "gift",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE17/90; PE22/163",
+      "source_url": "https://eldamo.org/content/words/word-1284836923.html",
+      "notes": ""
+    },
+    {
+      "id": "fire",
+      "english": [
+        "fire"
+      ],
+      "sindarin": "naur",
+      "pos": "noun",
+      "gloss": "fire",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/290, 299, 942; PE17/38, 101; PE23/136; PM/363; SA/nár",
+      "source_url": "https://eldamo.org/content/words/word-3001223523.html",
+      "notes": ""
+    },
+    {
+      "id": "sun",
+      "english": [
+        "sun"
+      ],
+      "sindarin": "Anor",
+      "pos": "noun",
+      "gloss": "Sun",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotRI; PE17/30, 38, 55; RC/297; SA/nár; SDI2/Anar; SI",
+      "source_url": "https://eldamo.org/content/words/word-1930217087.html",
+      "notes": "Capitalized as a celestial name in the sources."
+    },
+    {
+      "id": "moon",
+      "english": [
+        "moon"
+      ],
+      "sindarin": "Ithil",
+      "pos": "noun",
+      "gloss": "Moon",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LB/354; LBI; Let/425; LotR/1114; LotRI/Moon; MRI; PE17/30, 39, 121; SA/sil; WJI",
+      "source_url": "https://eldamo.org/content/words/word-535385615.html",
+      "notes": "Capitalized as a celestial name in the sources."
+    },
+    {
+      "id": "star",
+      "english": [
+        "star"
+      ],
+      "sindarin": "gil",
+      "pos": "noun",
+      "gloss": "star",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "Let/427; LotR/1113; MR/388, 470-471; PE17/22-23, 30, 50, 152; PE22/159; RC/232; RGEO/61, 65; S/106; SA/gil; VT42/11",
+      "source_url": "https://eldamo.org/content/words/word-60902367.html",
+      "notes": ""
+    },
+    {
+      "id": "glory",
+      "english": [
+        "glory"
+      ],
+      "sindarin": "aglar",
+      "pos": "noun",
+      "gloss": "glory",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "Let/448; LotR/238, 953; PE17/24, 105, 124; PE18/87; RC/421; RGEO/63-65; SA/aglar; VT47/13",
+      "source_url": "https://eldamo.org/content/words/word-1805593065.html",
+      "notes": ""
+    },
+    {
+      "id": "hope",
+      "english": [
+        "hope",
+        "trust"
+      ],
+      "sindarin": "estel",
+      "pos": "noun",
+      "gloss": "hope",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/1061; MR/320, 330, 470; PE17/117; UT/313; WJ/318",
+      "source_url": "https://eldamo.org/content/words/word-2277369249.html",
+      "notes": ""
+    },
+    {
+      "id": "light",
+      "english": [
+        "light"
+      ],
+      "sindarin": "calad",
+      "pos": "noun",
+      "gloss": "light",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE17/50, 84; UT/65",
+      "source_url": "https://eldamo.org/content/words/word-4273689701.html",
+      "notes": ""
+    },
+    {
+      "id": "sea",
+      "english": [
+        "sea"
+      ],
+      "sindarin": "gaear",
+      "pos": "noun",
+      "gloss": "sea",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "Let/386; LotR/238; PE17/27, 149; PM/363; RGEO/63-65; SA/ëar, gaer; WJ/400",
+      "source_url": "https://eldamo.org/content/words/word-3259339243.html",
+      "notes": ""
+    },
+    {
+      "id": "ocean",
+      "english": [
+        "ocean"
+      ],
+      "sindarin": "gaearon",
+      "pos": "noun",
+      "gloss": "ocean",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/238; PE17/27, 149; PM/348, 363; RGEO/63-65",
+      "source_url": "https://eldamo.org/content/words/word-891462027.html",
+      "notes": ""
+    },
+    {
+      "id": "tree",
+      "english": [
+        "tree"
+      ],
+      "sindarin": "galadh",
+      "pos": "noun",
+      "gloss": "tree",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LB/354; Let/426; LotR/1113; MR/182, 470; NM/349, 352; PE17/25, 50, 60, 63, 97, 136, 153; PE23/136, 139; RGEO/65; SA/alda, kal; UT/267",
+      "source_url": "https://eldamo.org/content/words/word-3005081253.html",
+      "notes": ""
+    },
+    {
+      "id": "land",
+      "english": [
+        "land"
+      ],
+      "sindarin": "dôr",
+      "pos": "noun",
+      "gloss": "land",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "Let/417, 427; MR/200; PE17/133, 164; PE23/139; RC/384; S/121, 188; SA/dôr; SI/Doriath; UT/245; UTI/Doriath; WJ/192, 370, 413",
+      "source_url": "https://eldamo.org/content/words/word-3950740861.html",
+      "notes": ""
+    },
+    {
+      "id": "world",
+      "english": [
+        "world",
+        "earth"
+      ],
+      "sindarin": "amar",
+      "pos": "noun",
+      "gloss": "world",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "NM/226, 228; PE17/104-105, 124",
+      "source_url": "https://eldamo.org/content/words/word-22584125.html",
+      "notes": ""
+    },
+    {
+      "id": "hill",
+      "english": [
+        "hill"
+      ],
+      "sindarin": "amon",
+      "pos": "noun",
+      "gloss": "hill",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/1097, 1115; LotRI/Emyn Uial; PE17/15, 33, 61, 93, 121; PM/186; RC/334, 772; S/204, 217; SA/er; UT/255, 280, 301; UTI/Emyn-nu-Fuin; VT42/17; WJ/187",
+      "source_url": "https://eldamo.org/content/words/word-2107077031.html",
+      "notes": ""
+    },
+    {
+      "id": "mountain",
+      "english": [
+        "mountain"
+      ],
+      "sindarin": "orod",
+      "pos": "noun",
+      "gloss": "mountain",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/469; PE17/33, 64, 89; PE23/133; RC/621, 765; S/118; SA/orod; UT/40, 54; WJ/192",
+      "source_url": "https://eldamo.org/content/words/word-1491591289.html",
+      "notes": ""
+    },
+    {
+      "id": "stone",
+      "english": [
+        "stone",
+        "rock"
+      ],
+      "sindarin": "gond",
+      "pos": "noun",
+      "gloss": "stone",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "NM/363; PE17/28-29; PE23/139; SA/gond; WJ/201",
+      "source_url": "https://eldamo.org/content/words/word-1084088573.html",
+      "notes": ""
+    },
+    {
+      "id": "gate",
+      "english": [
+        "gate",
+        "door"
+      ],
+      "sindarin": "annon",
+      "pos": "noun",
+      "gloss": "gate",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/305, 307; PE17/40, 45, 87, 90; S/238; SA/annon",
+      "source_url": "https://eldamo.org/content/words/word-3606114301.html",
+      "notes": ""
+    },
+    {
+      "id": "road",
+      "english": [
+        "road",
+        "way"
+      ],
+      "sindarin": "men",
+      "pos": "noun",
+      "gloss": "road",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "NM/372; UT/280; UTI/Men-i-Naugrim",
+      "source_url": "https://eldamo.org/content/words/word-3653772469.html",
+      "notes": ""
+    },
+    {
+      "id": "water",
+      "english": [
+        "water"
+      ],
+      "sindarin": "nen",
+      "pos": "noun",
+      "gloss": "water",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "NM/378; PE17/52, 77; RC/328; SA/nen; VT42/14",
+      "source_url": "https://eldamo.org/content/words/word-3687268913.html",
+      "notes": ""
+    },
+    {
+      "id": "heaven",
+      "english": [
+        "heaven",
+        "firmament",
+        "sky"
+      ],
+      "sindarin": "menel",
+      "pos": "noun",
+      "gloss": "heaven",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LB/354; LotR/238, 729; MR/387; PE17/24; RGEO/63-64; VT44/23",
+      "source_url": "https://eldamo.org/content/words/word-314754767.html",
+      "notes": ""
+    },
+    {
+      "id": "west",
+      "english": [
+        "west",
+        "sunset"
+      ],
+      "sindarin": "annûn",
+      "pos": "noun",
+      "gloss": "west",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LB/354; Let/448; LotR/674, 953, 1116, 1123; PE17/18, 64, 88, 102, 121; RC/473; SA/andúnë",
+      "source_url": "https://eldamo.org/content/words/word-1864027637.html",
+      "notes": ""
+    },
+    {
+      "id": "east",
+      "english": [
+        "east",
+        "sunrise"
+      ],
+      "sindarin": "amrûn",
+      "pos": "noun",
+      "gloss": "east",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/1116, 1123; PE17/18, 91, 122; SA/rómen",
+      "source_url": "https://eldamo.org/content/words/word-3136154397.html",
+      "notes": ""
+    },
+    {
+      "id": "south",
+      "english": [
+        "south"
+      ],
+      "sindarin": "harad",
+      "pos": "noun",
+      "gloss": "south",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/1115, 1123; PE17/18, 88; SA/hyarmen",
+      "source_url": "https://eldamo.org/content/words/word-614934925.html",
+      "notes": ""
+    },
+    {
+      "id": "north",
+      "english": [
+        "north"
+      ],
+      "sindarin": "forod",
+      "pos": "noun",
+      "gloss": "north",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/1123; PE17/18, 116; PE23/133; SA/formen",
+      "source_url": "https://eldamo.org/content/words/word-348549421.html",
+      "notes": ""
+    },
+    {
+      "id": "day",
+      "english": [
+        "day"
+      ],
+      "sindarin": "aur",
+      "pos": "noun",
+      "gloss": "day",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE17/120, 148; RC/727; SA/ur; VT44/28",
+      "source_url": "https://eldamo.org/content/words/word-2784467005.html",
+      "notes": ""
+    },
+    {
+      "id": "night",
+      "english": [
+        "night"
+      ],
+      "sindarin": "dû",
+      "pos": "noun",
+      "gloss": "night",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "NM/283; PE17/37, 87, 152; RC/269; SA/dú, lómë, sîr",
+      "source_url": "https://eldamo.org/content/words/word-3071271425.html",
+      "notes": ""
+    },
+    {
+      "id": "man",
+      "english": [
+        "man",
+        "human"
+      ],
+      "sindarin": "Adan",
+      "pos": "noun",
+      "gloss": "Man (as a species)",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "Let/282; LotR/1034, 1061, 1128; LotRI/Atani, Edain; LRI/Atani, Edain; LT1I/Edain; LT2I/Edain; MR/7, 373; MRI/Edain; PE17/18, 89, 117, 127; PM/324; PMI/Edain; RGEO/66; SA/adan; SI/Atani, Edain; SMI/Edain; UT/385; UTI/Atan",
+      "source_url": "https://eldamo.org/content/words/word-753238821.html",
+      "notes": "Attested capitalized Adan; refers to humankind, not only an individual male."
+    },
+    {
+      "id": "woman",
+      "english": [
+        "woman"
+      ],
+      "sindarin": "adaneth",
+      "pos": "noun",
+      "gloss": "(mortal) woman",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "MR/323, 349, 470",
+      "source_url": "https://eldamo.org/content/words/word-2438171517.html",
+      "notes": ""
+    },
+    {
+      "id": "elf",
+      "english": [
+        "elf"
+      ],
+      "sindarin": "Edhel",
+      "pos": "noun",
+      "gloss": "Elf",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LRI/Edhil; PE17/45, 97, 139, 141, 151-152; PM/346; RC/780; RGEO/62; SA/edhel, êl; SI/Sindar; UT/255, 318; UTI/Edhelrim; WJ/364, 377-378; WJI",
+      "source_url": "https://eldamo.org/content/words/word-311394245.html",
+      "notes": "Attested capitalized Edhel."
+    },
+    {
+      "id": "child",
+      "english": [
+        "child"
+      ],
+      "sindarin": "hên",
+      "pos": "noun",
+      "gloss": "child",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LR/322; MR/373; S/198; SA/híni; UT/57, 140; VT50/12, 18; WJ/160, 403",
+      "source_url": "https://eldamo.org/content/words/word-1512724021.html",
+      "notes": ""
+    },
+    {
+      "id": "horse",
+      "english": [
+        "horse"
+      ],
+      "sindarin": "roch",
+      "pos": "noun",
+      "gloss": "horse",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "Let/178, 282, 382; PE17/97; RC/241; SA/roch; UT/318",
+      "source_url": "https://eldamo.org/content/words/word-3875004085.html",
+      "notes": ""
+    },
+    {
+      "id": "bird",
+      "english": [
+        "bird"
+      ],
+      "sindarin": "aew",
+      "pos": "noun",
+      "gloss": "(small) bird",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE17/97; SA/lin¹",
+      "source_url": "https://eldamo.org/content/words/word-811844039.html",
+      "notes": ""
+    },
+    {
+      "id": "swan",
+      "english": [
+        "swan"
+      ],
+      "sindarin": "alph",
+      "pos": "noun",
+      "gloss": "swan",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/1114; NM/378; PE17/100; PE23/136; SA/alqua; UT/265; VT42/7",
+      "source_url": "https://eldamo.org/content/words/word-2924025105.html",
+      "notes": ""
+    },
+    {
+      "id": "flower",
+      "english": [
+        "flower"
+      ],
+      "sindarin": "alf",
+      "pos": "noun",
+      "gloss": "flower",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE17/153",
+      "source_url": "https://eldamo.org/content/words/word-2218921843.html",
+      "notes": ""
+    },
+    {
+      "id": "spider",
+      "english": [
+        "spider"
+      ],
+      "sindarin": "ungol",
+      "pos": "noun",
+      "gloss": "spider",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "Let/180; RC/490, 767",
+      "source_url": "https://eldamo.org/content/words/word-1216649663.html",
+      "notes": ""
+    },
+    {
+      "id": "blood",
+      "english": [
+        "blood"
+      ],
+      "sindarin": "sereg",
+      "pos": "noun",
+      "gloss": "blood",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE17/184; SA/sereg",
+      "source_url": "https://eldamo.org/content/words/word-403659609.html",
+      "notes": ""
+    },
+    {
+      "id": "long",
+      "english": [
+        "long"
+      ],
+      "sindarin": "and",
+      "pos": "adjective",
+      "gloss": "long",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE17/12, 40, 90, 121, 147; RC/765; SA/an(d); VT42/28",
+      "source_url": "https://eldamo.org/content/words/word-3929533291.html",
+      "notes": "This is also an English word; use tagged mode for reliable reversibility."
+    },
+    {
+      "id": "white",
+      "english": [
+        "white",
+        "pale"
+      ],
+      "sindarin": "nimp",
+      "pos": "adjective",
+      "gloss": "white",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE17/55, 168; SA/nim; VT48/18",
+      "source_url": "https://eldamo.org/content/words/word-2854880019.html",
+      "notes": ""
+    },
+    {
+      "id": "good",
+      "english": [
+        "good",
+        "excellent",
+        "fair"
+      ],
+      "sindarin": "maer",
+      "pos": "adjective",
+      "gloss": "good",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE17/162-163, 172",
+      "source_url": "https://eldamo.org/content/words/word-3652402261.html",
+      "notes": ""
+    },
+    {
+      "id": "holy",
+      "english": [
+        "holy",
+        "hallowed"
+      ],
+      "sindarin": "aer",
+      "pos": "adjective",
+      "gloss": "holy",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "GL/18; PE13/93, 113",
+      "source_url": "https://eldamo.org/content/words/word-669292895.html",
+      "notes": "Attested in Ae Adar nín; the English gloss is inferred from context."
+    },
+    {
+      "id": "song",
+      "english": [
+        "song"
+      ],
+      "sindarin": "lind",
+      "pos": "noun",
+      "gloss": "song",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE17/27; VT44/24; VT50/14, 18; WJ/309",
+      "source_url": "https://eldamo.org/content/words/word-3855995391.html",
+      "notes": "Also written linn in some attestations."
+    },
+    {
+      "id": "fate",
+      "english": [
+        "fate",
+        "doom"
+      ],
+      "sindarin": "amarth",
+      "pos": "noun",
+      "gloss": "fate",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "NM/227-228; PE17/66, 104, 114, 123-124; PE18/92; PMI/Amarth; S/224; SA/amarth; VT41/10",
+      "source_url": "https://eldamo.org/content/words/word-3222272777.html",
+      "notes": ""
+    },
+    {
+      "id": "heart",
+      "english": [
+        "heart",
+        "intention"
+      ],
+      "sindarin": "ind",
+      "pos": "noun",
+      "gloss": "heart (metaphorical)",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "MR/305; PE22/165",
+      "source_url": "https://eldamo.org/content/words/word-2354893653.html",
+      "notes": "Metaphorical heart: a particular purpose or intention, not the physical organ."
+    },
+    {
+      "id": "peace",
+      "english": [
+        "peace",
+        "rest"
+      ],
+      "sindarin": "îdh",
+      "pos": "noun",
+      "gloss": "peace",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE19/91; WJ/403-404",
+      "source_url": "https://eldamo.org/content/words/word-1488431229.html",
+      "notes": ""
+    },
+    {
+      "id": "twilight",
+      "english": [
+        "twilight"
+      ],
+      "sindarin": "uial",
+      "pos": "noun",
+      "gloss": "twilight",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/1111; LotRI/Emyn Uial; PE17/153, 169; SA/uial",
+      "source_url": "https://eldamo.org/content/words/word-1657626611.html",
+      "notes": ""
+    },
+    {
+      "id": "spring",
+      "english": [
+        "spring"
+      ],
+      "sindarin": "ethuil",
+      "pos": "noun",
+      "gloss": "spring (season)",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "AotM/62; LotR/1107; SD/129",
+      "source_url": "https://eldamo.org/content/words/word-1008917403.html",
+      "notes": ""
+    },
+    {
+      "id": "eight",
+      "english": [
+        "eight"
+      ],
+      "sindarin": "tolodh",
+      "pos": "cardinal number",
+      "gloss": "eight",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "PE17/95; SD/129; VT42/25, 31; VT48/6",
+      "source_url": "https://eldamo.org/content/words/word-3023271443.html",
+      "notes": ""
+    },
+    {
+      "id": "second",
+      "english": [
+        "second"
+      ],
+      "sindarin": "edwen",
+      "pos": "ordinal number",
+      "gloss": "second",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "AotM/62; SD/129",
+      "source_url": "https://eldamo.org/content/words/word-4191424859.html",
+      "notes": ""
+    },
+    {
+      "id": "glittering",
+      "english": [
+        "glittering"
+      ],
+      "sindarin": "silivren",
+      "pos": "adjective",
+      "gloss": "(white) glittering",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/238, 1116; PE17/23, 25; PE23/138; RGEO/63-65",
+      "source_url": "https://eldamo.org/content/words/word-3673974815.html",
+      "notes": "Attested in A Elbereth Gilthoniel."
+    },
+    {
+      "id": "sparkling",
+      "english": [
+        "sparkling"
+      ],
+      "sindarin": "míriel",
+      "pos": "adjective",
+      "gloss": "sparkling like jewels",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LotR/238; PE17/24; PE22/152; RGEO/63-65",
+      "source_url": "https://eldamo.org/content/words/word-1877589877.html",
+      "notes": "Attested in A Elbereth Gilthoniel."
+    },
+    {
+      "id": "here",
+      "english": [
+        "here"
+      ],
+      "sindarin": "sí",
+      "pos": "adverb",
+      "gloss": "here",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "LB/354; LotR/238, 729; PE17/27, 67, 94, 127; PE22/147; RGEO/63-64; VT49/34",
+      "source_url": "https://eldamo.org/content/words/word-3098131039.html",
+      "notes": ""
+    },
+    {
+      "id": "halfling",
+      "english": [
+        "halfling",
+        "hobbit"
+      ],
+      "sindarin": "Perian",
+      "pos": "noun",
+      "gloss": "Halfling",
+      "attestation": "Tolkien-attested Late Sindarin",
+      "period": "1950–1973",
+      "source_ref": "Let/425, 427, 448; LotR/768, 807, 859, 953, 966, 1114, 1116, 1130; LotRI/Hobbit, Periain; PE17/66, 96, 100, 102; PMI/Periannath; RGEO/67; S/303; SDI1/Periain, Periannath; SI/Halflings, Periannath; UTI/Halflings, Perian G",
+      "source_url": "https://eldamo.org/content/words/word-1951238637.html",
+      "notes": "Attested capitalized Perian; also means Hobbit."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "well-met",
+      "english": "Well met!",
+      "english_aliases": [
+        "well met"
+      ],
+      "sindarin": "Mae govannen!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings I.12; Letter 230",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/ainavedui.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": ""
+    },
+    {
+      "id": "hail-westman",
+      "english": "Hail at last, Westman!",
+      "english_aliases": [
+        "hail at last westman"
+      ],
+      "sindarin": "Ai na vedui Dúnadan!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings I.12",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/ainavedui.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": "The phrase is attested; its English gloss is inferred from the nearby salutation, not separately supplied by Tolkien."
+    },
+    {
+      "id": "run-swift",
+      "english": "Run swift, run swift, Asfaloth!",
+      "english_aliases": [
+        "run swift asfaloth"
+      ],
+      "sindarin": "Noro lim, noro lim, Asfaloth!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings I.12; Parma Eldalamberon 17, p. 18",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/norolim.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": ""
+    },
+    {
+      "id": "moria-doors",
+      "english": "The doors of Durin, lord of Moria:",
+      "english_aliases": [],
+      "sindarin": "Ennyn Durin aran Moria:",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.4",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/portesmoria.html",
+      "set": "moria-gate",
+      "sequence": 1,
+      "notes": ""
+    },
+    {
+      "id": "moria-password",
+      "english": "Say “friend” and enter.",
+      "english_aliases": [
+        "speak friend and enter",
+        "speak, friend, and enter",
+        "say friend and enter"
+      ],
+      "sindarin": "Pedo mellon a minno.",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.4",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/portesmoria.html",
+      "set": "moria-gate",
+      "sequence": 2,
+      "notes": ""
+    },
+    {
+      "id": "moria-narvi",
+      "english": "I, Narvi, made them:",
+      "english_aliases": [],
+      "sindarin": "Im Narvi hain echant:",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.4",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/portesmoria.html",
+      "set": "moria-gate",
+      "sequence": 3,
+      "notes": ""
+    },
+    {
+      "id": "moria-celebrimbor",
+      "english": "Celebrimbor of Hollin drew these signs.",
+      "english_aliases": [],
+      "sindarin": "Celebrimbor o Eregion teithant i thiw hin.",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.4",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/portesmoria.html",
+      "set": "moria-gate",
+      "sequence": 4,
+      "notes": ""
+    },
+    {
+      "id": "fire-saving",
+      "english": "Fire be for the saving of us!",
+      "english_aliases": [],
+      "sindarin": "Naur an edraith ammen!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.3–4; The Treason of Isengard, p. 175",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/gandalffeu.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": ""
+    },
+    {
+      "id": "fire-against",
+      "english": "Fire against the werewolf-host!",
+      "english_aliases": [],
+      "sindarin": "Naur dan i ngaurhoth!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.4",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/gandalffeu.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": ""
+    },
+    {
+      "id": "gilraen-linnod",
+      "english": "I gave Hope to the Dúnedain; I have kept no hope for myself.",
+      "english_aliases": [
+        "i gave hope to the dunedain i have kept no hope for myself"
+      ],
+      "sindarin": "Ónen i-Estel Edain, ú-chebin estel anim.",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings, Appendix A(v)",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/linnod.html",
+      "set": "gilraen-linnod",
+      "sequence": 1,
+      "notes": "Some editions print Onen without the acute accent.",
+      "sindarin_aliases": [
+        "Onen i-Estel Edain, ú-chebin estel anim."
+      ]
+    },
+    {
+      "id": "cormallen-long-life",
+      "english": "May the Halflings live long!",
+      "english_aliases": [],
+      "sindarin": "Cuio i pheriain anann!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings VI.4; Letter 230",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/cormallensindarin.html",
+      "set": "cormallen",
+      "sequence": 1,
+      "notes": ""
+    },
+    {
+      "id": "cormallen-glory",
+      "english": "Glory to the Halflings!",
+      "english_aliases": [],
+      "sindarin": "Aglar ’ni Pheriannath!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings VI.4; Letter 230",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/cormallensindarin.html",
+      "set": "cormallen",
+      "sequence": 2,
+      "notes": "",
+      "sindarin_aliases": [
+        "Aglar 'ni Pheriannath!"
+      ]
+    },
+    {
+      "id": "cormallen-frodo-sam",
+      "english": "Frodo and Sam, princes of the West, glorify [them]!",
+      "english_aliases": [],
+      "sindarin": "Daur a Berhael, Conin en Annûn! Eglerio!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings VI.4; Letter 230",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/cormallensindarin.html",
+      "set": "cormallen",
+      "sequence": 3,
+      "notes": ""
+    },
+    {
+      "id": "eglerio",
+      "english": "Glorify [them]!",
+      "english_aliases": [],
+      "sindarin": "Eglerio!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings VI.4; Letter 230",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/cormallensindarin.html",
+      "set": "cormallen",
+      "sequence": 4,
+      "notes": ""
+    },
+    {
+      "id": "vengeance-comes",
+      "english": "Vengeance comes!",
+      "english_aliases": [],
+      "sindarin": "Tôl acharn!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The War of the Jewels, p. 254",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/hurinsindarin.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": "An alternative version, Tûl acharn, is noted on p. 301.",
+      "sindarin_aliases": [
+        "Tûl acharn!"
+      ]
+    },
+    {
+      "id": "elbereth-invocation",
+      "english": "O Elbereth Star-kindler,",
+      "english_aliases": [],
+      "sindarin": "A Elbereth Gilthoniel",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.1; The Road Goes Ever On, pp. 61–65",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aelberethgilthoniel.html",
+      "set": "a-elbereth",
+      "sequence": 1,
+      "notes": ""
+    },
+    {
+      "id": "elbereth-glittering",
+      "english": "white glittering and sparkling like jewels",
+      "english_aliases": [],
+      "sindarin": "silivren penna míriel",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.1; The Road Goes Ever On, pp. 61–65",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aelberethgilthoniel.html",
+      "set": "a-elbereth",
+      "sequence": 2,
+      "notes": ""
+    },
+    {
+      "id": "elbereth-glory",
+      "english": "the glory of the star-host slants down from the firmament!",
+      "english_aliases": [],
+      "sindarin": "o menel aglar elenath!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.1; The Road Goes Ever On, pp. 61–65",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aelberethgilthoniel.html",
+      "set": "a-elbereth",
+      "sequence": 3,
+      "notes": ""
+    },
+    {
+      "id": "elbereth-gazed",
+      "english": "Having gazed afar",
+      "english_aliases": [],
+      "sindarin": "Na-chaered palan-díriel",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.1; The Road Goes Ever On, pp. 61–65",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aelberethgilthoniel.html",
+      "set": "a-elbereth",
+      "sequence": 4,
+      "notes": ""
+    },
+    {
+      "id": "elbereth-middle-earth",
+      "english": "from the tree-tangled lands of Middle-earth,",
+      "english_aliases": [],
+      "sindarin": "o galadhremmin ennorath,",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.1; The Road Goes Ever On, pp. 61–65",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aelberethgilthoniel.html",
+      "set": "a-elbereth",
+      "sequence": 5,
+      "notes": ""
+    },
+    {
+      "id": "elbereth-sing",
+      "english": "to thee, Everwhite, will I sing",
+      "english_aliases": [],
+      "sindarin": "Fanuilos le linnathon",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.1; The Road Goes Ever On, pp. 61–65",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aelberethgilthoniel.html",
+      "set": "a-elbereth",
+      "sequence": 6,
+      "notes": ""
+    },
+    {
+      "id": "elbereth-ocean",
+      "english": "on this side of the ocean, here on this side of the Great Ocean.",
+      "english_aliases": [],
+      "sindarin": "nef aear, sí nef aearon!",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "The Lord of the Rings II.1; The Road Goes Ever On, pp. 61–65",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aelberethgilthoniel.html",
+      "set": "a-elbereth",
+      "sequence": 7,
+      "notes": ""
+    },
+    {
+      "id": "king-greeting",
+      "english": "the King’s greeting from Minas Tirith,",
+      "english_aliases": [
+        "the kings greeting from minas tirith"
+      ],
+      "sindarin": "suilad uin aran o Minas Tirith",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "Sauron Defeated, pp. 128–131; King’s Letter",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/lettreduroi.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": ""
+    },
+    {
+      "id": "his-friends",
+      "english": "his friends",
+      "english_aliases": [],
+      "sindarin": "mhellyn în",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "Sauron Defeated, pp. 128–131; King’s Letter",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/lettreduroi.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": "Inflected attested form; do not mechanically generalize it to every context."
+    },
+    {
+      "id": "his-sons",
+      "english": "his sons",
+      "english_aliases": [],
+      "sindarin": "ionnath dîn",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "Sauron Defeated, pp. 128–131; King’s Letter",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/lettreduroi.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": "Inflected attested form."
+    },
+    {
+      "id": "his-daughters",
+      "english": "his daughters",
+      "english_aliases": [],
+      "sindarin": "sellath dîn",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "Sauron Defeated, pp. 128–131; King’s Letter",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/lettreduroi.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": "Inflected attested form."
+    },
+    {
+      "id": "his-wife",
+      "english": "his wife",
+      "english_aliases": [],
+      "sindarin": "bess dîn",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "Sauron Defeated, pp. 128–131; King’s Letter",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/lettreduroi.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": "Inflected attested form."
+    },
+    {
+      "id": "my-heart-tells-me",
+      "english": "My heart tells me.",
+      "english_aliases": [],
+      "sindarin": "Guren bêd enni.",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "Vinyar Tengwar 41",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/gurenbedenni.html",
+      "set": "phrases",
+      "sequence": null,
+      "notes": "Glaemscrafu glosses the heart here as the inner mind."
+    },
+    {
+      "id": "our-father",
+      "english": "Our Father, who art in Heaven,",
+      "english_aliases": [],
+      "sindarin": "Ae Adar nín i vi Menel",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "Vinyar Tengwar 44, pp. 21–30",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aeadarnin.html",
+      "set": "ae-adar-nin",
+      "sequence": 1,
+      "notes": ""
+    },
+    {
+      "id": "hallowed-name",
+      "english": "hallowed be Thy Name.",
+      "english_aliases": [],
+      "sindarin": "no aer i eneth lín",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "Vinyar Tengwar 44, pp. 21–30",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aeadarnin.html",
+      "set": "ae-adar-nin",
+      "sequence": 2,
+      "notes": ""
+    },
+    {
+      "id": "thy-kingdom-come",
+      "english": "Thy Kingdom come,",
+      "english_aliases": [],
+      "sindarin": "tolo i arnad lín",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "Vinyar Tengwar 44, pp. 21–30",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aeadarnin.html",
+      "set": "ae-adar-nin",
+      "sequence": 3,
+      "notes": ""
+    },
+    {
+      "id": "thy-will-be-done",
+      "english": "Thy Will be done,",
+      "english_aliases": [],
+      "sindarin": "caro den i innas lin",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "Vinyar Tengwar 44, pp. 21–30",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aeadarnin.html",
+      "set": "ae-adar-nin",
+      "sequence": 4,
+      "notes": ""
+    },
+    {
+      "id": "daily-bread",
+      "english": "Give us this day our daily bread,",
+      "english_aliases": [],
+      "sindarin": "Anno ammen sír imbas ilaurui vín",
+      "attestation": "Tolkien-attested phrase",
+      "source_ref": "Vinyar Tengwar 44, pp. 21–30",
+      "source_url": "https://glaemscrafu.jrrvf.com/english/aeadarnin.html",
+      "set": "ae-adar-nin",
+      "sequence": 5,
+      "notes": ""
+    }
+  ]
+}
